@@ -12,7 +12,7 @@
 
 ## Схема підключення
 
-<img width="2100" height="1512" alt="wiring" src="https://github.com/user-attachments/assets/567f30c0-b447-4b43-aab4-fc14ff44e066" />
+<img width="2000" height="1400" alt="proteus" src="https://github.com/user-attachments/assets/44f67a61-156a-46a7-8506-c67ad6c04802" />
 
 ## Налаштування CubeMX
 
