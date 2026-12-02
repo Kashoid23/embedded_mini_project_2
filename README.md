@@ -16,7 +16,15 @@
 
 ## Налаштування CubeMX
 
-
+<img width="1890" height="836" alt="Знімок екрана 2026-12-02 123812" src="https://github.com/user-attachments/assets/915df59e-8f52-474d-b3d6-3351d48ea451" />
+<img width="1889" height="836" alt="Знімок екрана 2026-12-02 123903" src="https://github.com/user-attachments/assets/715c8c3a-dc5a-4cd4-97e2-929c52936331" />
+<img width="1892" height="839" alt="Знімок екрана 2026-12-02 123925" src="https://github.com/user-attachments/assets/81e99aaa-9a0a-46c0-9a42-4c18cc0b1918" />
+<img width="1889" height="840" alt="Знімок екрана 2026-12-02 123949" src="https://github.com/user-attachments/assets/6e39f472-3a5f-4a64-9b68-77a2858bda23" />
+<img width="1892" height="838" alt="Знімок екрана 2026-12-02 124009" src="https://github.com/user-attachments/assets/2acfb576-269d-44d8-a606-ee44997bf4a8" />
+<img width="1887" height="840" alt="Знімок екрана 2026-12-02 124050" src="https://github.com/user-attachments/assets/6a45e66d-978a-4d5d-83b4-d42e827103a3" />
+<img width="1889" height="835" alt="Знімок екрана 2026-12-02 124108" src="https://github.com/user-attachments/assets/4202e2c5-0a6d-4838-8fcb-40f0884c9f93" />
+<img width="1889" height="837" alt="Знімок екрана 2026-12-02 124125" src="https://github.com/user-attachments/assets/a1c33ec3-9499-4c82-aa29-05fadd65af07" />
+<img width="1887" height="839" alt="Знімок екрана 2026-12-02 124201" src="https://github.com/user-attachments/assets/e7911763-fb5b-44a6-a9f4-12de6f3c5073" />
 
 ## Як це працює
 
