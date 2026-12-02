@@ -14,6 +14,20 @@
 
 <img width="2000" height="1400" alt="proteus" src="https://github.com/user-attachments/assets/44f67a61-156a-46a7-8506-c67ad6c04802" />
 
+| Компонент | STM32F411 |
+|---|---|
+| LED жовтий (авто) + R 220 Ω, катод → GND | PB14 |
+| LED червоний (авто) + R 220 Ω, катод → реле NO | PB13 |
+| LED зелений (авто) + R 220 Ω, катод → реле NO | PB15 |
+| LED червоний (пішохід) + R 220 Ω, катод → реле NO | PB0 |
+| LED зелений (пішохід) + R 220 Ω, катод → реле NO | PB1 |
+| Реле IN (open-drain, активний LOW); COM → GND | PB12 |
+| Buzzer: R 1 кОм → база NPN, колектор → buzzer → 3V3, 1N4148 паралельно buzzer'у, емітер → GND | PA6 |
+| Кнопка пішохода → GND (pull-up) | PA1 |
+| Кнопка KEY на платі → GND (pull-up) | PA0 |
+| Реле VCC / GND ← окрема плата 5 В | — |
+| Спільна земля | GND |
+
 ## Налаштування CubeMX
 
 <img width="1890" height="836" alt="Знімок екрана 2026-12-02 123812" src="https://github.com/user-attachments/assets/915df59e-8f52-474d-b3d6-3351d48ea451" />
