@@ -59,8 +59,6 @@ void Error_Handler(void);
 /* USER CODE END EFP */
 
 /* Private defines -----------------------------------------------------------*/
-#define WAIT_LED_Pin GPIO_PIN_13
-#define WAIT_LED_GPIO_Port GPIOC
 #define FAULT_KEY_Pin GPIO_PIN_0
 #define FAULT_KEY_GPIO_Port GPIOA
 #define FAULT_KEY_EXTI_IRQn EXTI0_IRQn
